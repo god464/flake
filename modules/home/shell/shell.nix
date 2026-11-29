@@ -10,7 +10,9 @@ in
       starship.enable = true;
       ripgrep.enable = true;
       fd.enable = true;
+      bat.enable = true;
       bottom.enable = true;
+      devenv.enable = true;
     };
   };
 }
