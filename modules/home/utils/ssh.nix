@@ -10,13 +10,15 @@
           HashKnownHosts = true;
         };
         "github.com" = {
-          Hostname = "github.com";
+          Hostname = "ssh.github.com";
+          port = 443;
           User = "git";
           IdentityFile = "~/.ssh/id_ed25519";
           IdentitiesOnly = true;
         };
         "github_work" = {
-          Hostname = "github.com";
+          Hostname = "ssh.github.com";
+          port = 443;
           User = "git";
           IdentityFile = "~/.ssh/github_work";
           IdentitiesOnly = true;
