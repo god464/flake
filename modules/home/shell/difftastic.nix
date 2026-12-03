@@ -7,7 +7,6 @@ in
     programs.difftastic = {
       enable = true;
       git.enable = true;
-      jujutsu.enable = true;
       git.mode = "both";
     };
   };

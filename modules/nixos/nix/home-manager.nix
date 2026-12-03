@@ -21,7 +21,7 @@ in
         inputs.zen-browser.homeModules.beta
       ];
       extraSpecialArgs = { inherit inputs; };
-      users.cl.home.stateVersion = "26.11";
+      users.cl.home.stateVersion = "27.05";
     };
   };
 }

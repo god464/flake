@@ -50,7 +50,8 @@
     tmux.enable = true;
     zen.enable = true;
     chromium.enable = true;
-    zed.enable = true;
+    # zed.enable = true;
+    vscode.enable = true;
   };
   desktop'.niri.enable = true;
   environment.etc."machine-id" = {
