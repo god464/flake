@@ -60,6 +60,11 @@
     };
     llm-agents = {
       url = "github:numtide/llm-agents.nix";
+      inputs = {
+        flake-parts.follows = "flake-parts";
+        nixpkgs.follows = "nixpkgs";
+        systems.follows = "systems";
+      };
     };
     systems.url = "github:nix-systems/default";
   };
