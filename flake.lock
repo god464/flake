@@ -288,6 +288,26 @@
         "type": "github"
       }
     },
+    "luciole": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796523247,
+        "narHash": "sha256-Mx6sm7dvNtvBRruANFuXpqmdjA4W5jPKCyjJNLRBA34=",
+        "owner": "noctalia-dev",
+        "repo": "luciole",
+        "rev": "7db470f8fa8cf6b45f2670b186621361597333f9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "luciole",
+        "type": "github"
+      }
+    },
     "microvm": {
       "inputs": {
         "nixpkgs": [
@@ -360,6 +380,46 @@
         "type": "github"
       }
     },
+    "noctalia": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796523887,
+        "narHash": "sha256-Ktm/kQ//zbmDxDs7WP1oZeQts1to9rHe4s/Eyfiv4pI=",
+        "owner": "noctalia-dev",
+        "repo": "noctalia",
+        "rev": "184d2a156e1caacc851650bfd7e7b917aa9c13d1",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "noctalia",
+        "type": "github"
+      }
+    },
+    "noctalia-greeter": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796207535,
+        "narHash": "sha256-5uMVZBqk380slyIprYIV0Vaz/nnMdDYE+uXCzc7lmxM=",
+        "owner": "noctalia-dev",
+        "repo": "noctalia-greeter",
+        "rev": "ed365d282a78d0950c5fde55b716a6897db9e2ca",
+        "type": "github"
+      },
+      "original": {
+        "owner": "noctalia-dev",
+        "repo": "noctalia-greeter",
+        "type": "github"
+      }
+    },
     "nur": {
       "inputs": {
         "flake-parts": [
@@ -428,10 +488,13 @@
         "git-hooks-nix": "git-hooks-nix",
         "home-manager": "home-manager",
         "llm-agents": "llm-agents",
+        "luciole": "luciole",
         "microvm": "microvm",
         "nix-index-database": "nix-index-database",
         "nixos-facter-modules": "nixos-facter-modules",
         "nixpkgs": "nixpkgs",
+        "noctalia": "noctalia",
+        "noctalia-greeter": "noctalia-greeter",
         "ph": "ph",
         "preservation": "preservation",
         "sops-nix": "sops-nix",

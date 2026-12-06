@@ -35,6 +35,7 @@ jobs:
         with:
           extra-conf: |
             substituters = https://cache.numtide.com/
+
             trusted-public-keys = niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g=
 
       - name: Magic Nix Cache
@@ -45,7 +46,7 @@ jobs:
         with:
           name: fufu
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
-          extraPullNames: nix-community
+          extraPullNames: nix-community, noctalia
 
       - name: Build ${{ matrix.name }}
         run: nix build --print-build-logs --no-link ".#${{ matrix.attr }}"

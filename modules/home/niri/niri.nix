@@ -234,9 +234,6 @@ in
         };
       };
     };
-    home.packages = with pkgs; [
-      nautilus
-      gcr_4
-    ];
+    home.packages = with pkgs; [ gcr_4 ];
   };
 }
