@@ -33,7 +33,7 @@ jobs:
     steps:
       - id: automerge
         name: automerge
-        uses: 'god464/automerge-action@v1.0.7'
+        uses: 'god464/automerge-action@v1.0.8'
         with:
           merge-labels: 'dependencies'
           merge-method: 'squash'
