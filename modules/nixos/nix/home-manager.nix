@@ -18,8 +18,11 @@ in
       useUserPackages = true;
       sharedModules = [
         topcfg.flake.homeModules.default
-        inputs.zen-browser.homeModules.beta
-      ];
+      ]
+      ++ (with inputs; [
+        zen-browser.homeModules.beta
+        umbriel.homeModules.default
+      ]);
       extraSpecialArgs = { inherit inputs; };
       users.cl.home.stateVersion = "27.05";
     };

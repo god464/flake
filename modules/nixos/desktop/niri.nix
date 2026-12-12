@@ -2,7 +2,6 @@
   config,
   lib,
   pkgs,
-  inputs,
   ...
 }:
 let
@@ -10,11 +9,6 @@ let
   cfg = config.desktop'.niri;
 in
 {
-  imports = with inputs; [
-    noctalia.nixosModules.default
-    noctalia-greeter.nixosModules.default
-    luciole.nixosModules.default
-  ];
   options.desktop'.niri.enable = mkEnableOption "niri";
   config = mkIf cfg.enable {
     environment.systemPackages = [ pkgs.wl-clipboard-rs ];

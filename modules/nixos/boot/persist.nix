@@ -57,7 +57,6 @@ in
           ".config/zen"
           ".config/gh"
           ".omp"
-          ".config/Code"
         ];
       };
     };

@@ -1,9 +1,4 @@
-{
-  pkgs,
-  osConfig,
-  lib,
-  ...
-}:
+{ osConfig, lib, ... }:
 let
   cfg = osConfig.programs.niri;
 in
@@ -234,6 +229,5 @@ in
         };
       };
     };
-    home.packages = with pkgs; [ gcr_4 ];
   };
 }

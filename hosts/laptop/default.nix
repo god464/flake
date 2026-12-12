@@ -53,7 +53,7 @@
     # zed.enable = true;
     # vscode.enable = true;
   };
-  desktop'.niri.enable = true;
+  desktop'.umbriel.enable = true;
   environment.etc."machine-id" = {
     text = "12d844a4fc17460abb59c9e077267d82";
     mode = "0444";

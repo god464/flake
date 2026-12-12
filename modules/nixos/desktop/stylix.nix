@@ -6,7 +6,7 @@
   ...
 }:
 let
-  cfg = config.programs.niri;
+  cfg = config.services.displayManager;
 in
 {
   imports = [ inputs.stylix.nixosModules.stylix ];

@@ -1,6 +1,6 @@
 { osConfig, lib, ... }:
 let
-  cfg = osConfig.services.displayManager;
+  cfg = osConfig.stylix;
 in
 {
   config = lib.mkIf cfg.enable {
