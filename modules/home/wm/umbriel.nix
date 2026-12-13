@@ -7,10 +7,7 @@ in
     programs.umbriel = {
       enable = true;
       settings = {
-        general = {
-          mod_key = "Super";
-          show_cheatsheet = false;
-        };
+        general.show_cheatsheet = false;
         input = {
           keyboard = {
             layout = "us";
@@ -19,6 +16,7 @@ in
           touchpad = {
             tap = true;
             natural_scroll = true;
+            tap_and_drag = true;
             accel_profile = "adaptive";
           };
         };
@@ -26,11 +24,7 @@ in
           mode = "1920x1080@60";
           scale = 1.25;
         };
-        appearance = {
-          prefer_no_csd = true;
-          border_width = 2;
-          corner_radius = 20;
-        };
+        appearance.border_width = 2;
         layout = {
           gap = 10;
           extent_presets = [
@@ -58,7 +52,7 @@ in
           "Mod+Shift+Slash" = "cheatsheet-open";
           "Mod+Return" = "spawn ghostty";
           "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
-          "Mod+Escape" = "spawn noctalia msg lockScreen lock";
+          "Mod+Escape" = "spawn noctalia msg session lock";
           "Mod+V" = "spawn noctalia msg panel-toggle clipboard";
           "XF86AudioRaiseVolume" = {
             action = "spawn noctalia msg volume-up";
@@ -91,6 +85,8 @@ in
           "Mod+Shift+L" = "column-move-right";
           "Mod+Shift+K" = "window-move-up";
           "Mod+Shift+J" = "window-move-down";
+          "Mod+Comma" = "window-consume-or-expel-left";
+          "Mod+Period" = "window-consume-or-expel-right";
           "Mod+1" = "workspace-switch --index 1";
           "Mod+2" = "workspace-switch --index 2";
           "Mod+3" = "workspace-switch --index 3";
@@ -123,6 +119,8 @@ in
           "Mod+Shift+V" = "window-focus-switch-floating";
           "Mod+W" = "column-toggle-tabbed";
           "Print" = "spawn noctalia msg screenshot-region";
+          "Alt+Tab" = "spawn noctalia msg window-switcher hold";
+          "Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse";
           "Mod+Shift+E" = "session-quit";
           "Mod+Shift+P" = "dpms-off";
         };

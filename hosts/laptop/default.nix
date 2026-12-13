@@ -60,6 +60,6 @@
   };
   services' = {
     gpg.enable = true;
-    ssh.hostKey = "/var/lib/ssh/ssh_host_ed25519_key";
+    ssh.hostKey = "/var/lib/ssh/ssh_host_mldsa44_ed25519_key";
   };
 }
