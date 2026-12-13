@@ -6,7 +6,7 @@ in
 {
   options.network'.dae.enable = mkEnableOption "dae";
   config = mkIf cfg.enable {
-    sops = {
+    vaultix = {
       secrets.sub1 = { };
       templates."config.dae".content = ''
         global {
@@ -47,7 +47,7 @@ in
         }
 
         subscription {
-           main_sub: '${config.sops.placeholder.sub1}'
+           main_sub: '${config.vaultix.placeholder.sub1}'
         }
 
         group {
@@ -78,7 +78,7 @@ in
     };
     services.dae = {
       enable = true;
-      configFile = "${config.sops.templates."config.dae".path}";
+      configFile = config.vaultix.templates."config.dae".path;
     };
   };
 }

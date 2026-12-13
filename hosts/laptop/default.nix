@@ -24,10 +24,18 @@
     net.name = "laptop";
     clash.enable = true;
   };
-  sops = {
-    age.keyFile = "/var/lib/secrets/keys.txt";
-    defaultSopsFile = ./secrets.yaml;
-    secrets.passwd.neededForUsers = true;
+  vaultix = {
+    settings = {
+      hostPubkey = ../../secrets/laptop-host.pub;
+      hostKeys = [
+        {
+          path = "/var/lib/secrets/keys.txt";
+          type = "age";
+        }
+      ];
+    };
+    secrets.passwd.file = ../../secrets/laptop-passwd.age;
+    beforeUserborn = [ "passwd" ];
   };
   nix'.home-manager.enable = true;
   users.users.cl = {
@@ -39,7 +47,7 @@
     ];
     createHome = true;
     shell = pkgs.fish;
-    hashedPasswordFile = config.sops.secrets.passwd.path;
+    hashedPasswordFile = config.vaultix.secrets.passwd.path;
   };
   hardware = {
     cpu.amd.updateMicrocode = true;

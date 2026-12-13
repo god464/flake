@@ -10,10 +10,6 @@ in
         ls = "eza";
         cd = "z";
         cat = "bat";
-        diff = "batdiff";
-        less = "batpipe";
-        rg = "batgrep";
-        man = "batman";
       };
     };
   };

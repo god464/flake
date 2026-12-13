@@ -5,10 +5,7 @@
       url = "github:hercules-ci/flake-parts";
       inputs.nixpkgs-lib.follows = "nixpkgs";
     };
-    sops-nix = {
-      url = "github:Mic92/sops-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    vaultix.url = "github:milieuim/vaultix";
     disko = {
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -91,6 +88,7 @@
       systems = [ "x86_64-linux" ];
       debug = true;
       imports = [
+        inputs.vaultix.flakeModules.default
         ./pkgs
         ./hosts
         ./shells

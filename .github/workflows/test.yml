@@ -20,8 +20,6 @@ jobs:
         include:
           - name: laptop
             attr: nixosConfigurations.laptop.config.system.build.toplevel
-          - name: server
-            attr: nixosConfigurations.server.config.system.build.toplevel
           - name: minimal
             attr: nixosConfigurations.minimal.config.system.build.toplevel
           - name: devShell

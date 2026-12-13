@@ -6,13 +6,13 @@ in
 {
   options.web'.app.linkwarden.enable = mkEnableOption "linkwarden";
   config = mkIf cfg.enable {
-    sops.secrets.nextauth_key = { };
+    vaultix.secrets.nextauth_key = { };
     services = {
       linkwarden = {
         enable = true;
         secretFiles = {
-          NEXTAUTH_SECRET = config.sops.secrets.nextauth_key.path;
-          MEILI_MASTER_KEY = config.sops.secrets.master_key.path;
+          NEXTAUTH_SECRET = config.vaultix.secrets.nextauth_key.path;
+          MEILI_MASTER_KEY = config.vaultix.secrets.master_key.path;
         };
       };
       nginx.virtualHosts.localhost.locations."/".proxyPass = "http://localhost:3000/";

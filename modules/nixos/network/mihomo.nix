@@ -11,7 +11,7 @@ in
 {
   options.network'.mihomo.enable = mkEnableOption "mihomo";
   config = mkIf cfg.enable {
-    sops = {
+    vaultix = {
       secrets = {
         subscription = { };
         controller = { };
@@ -24,7 +24,7 @@ in
           "log-level" = "info";
           ipv6 = true;
           "external-controller" = "127.0.0.1:9090";
-          secret = config.sops.placeholder.controller;
+          secret = config.vaultix.placeholder.controller;
           profile = {
             "store-selected" = true;
             "store-fake-ip" = true;
@@ -63,7 +63,7 @@ in
           };
           "proxy-providers".airport = {
             type = "http";
-            url = config.sops.placeholder.subscription;
+            url = config.vaultix.placeholder.subscription;
             path = "./providers/airport.yaml";
             interval = 86400;
             "health-check" = {
@@ -104,7 +104,7 @@ in
       enable = true;
       tunMode = true;
       webui = pkgs.metacubexd;
-      configFile = config.sops.templates."mihomo.yaml".path;
+      configFile = config.vaultix.templates."mihomo.yaml".path;
     };
   };
 }

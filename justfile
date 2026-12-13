@@ -1,3 +1,11 @@
+[group('secrets')]
+@renc:
+    nix run .#vaultix.app.x86_64-linux.renc
+
+[group('secrets')]
+@edit-secret path:
+    nix run .#vaultix.app.x86_64-linux.edit -- {{ path }}
+
 [group('nixos')]
 [linux]
 @install target:

@@ -9,7 +9,7 @@ in
     services = {
       photoprism = {
         enable = true;
-        passwordFile = config.sops.secrets.photoprism.path;
+        passwordFile = config.vaultix.secrets.photoprism.path;
         originalsPath = "/var/lib/private/photoprism/originals";
         address = "0.0.0.0";
         settings = {

@@ -33,6 +33,10 @@ in
             directory = ".ssh";
             mode = "0700";
           }
+          {
+            directory = ".config/age";
+            mode = "0700";
+          }
           ".cache/nvim"
           ".cache/pre-commit"
           ".cache/treefmt"

@@ -20,7 +20,7 @@ in
           server = {
             port = "8888";
             bind_address = "0.0.0.0";
-            secret_key = config.sops.secrets.searxng.path;
+            secret_key = config.vaultix.secrets.searxng.path;
             image_proxy = true;
             method = "GET";
           };
