@@ -16,5 +16,11 @@ in
       enableSSHSupport = true;
       pinentryPackage = pkgs.pinentry-tty;
     };
+    preservation.preserveAt."/persist".users.cl.directories = [
+      {
+        directory = ".gnupg";
+        mode = "0700";
+      }
+    ];
   };
 }

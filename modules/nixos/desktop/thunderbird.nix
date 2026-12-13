@@ -9,5 +9,6 @@ in
       enable = true;
       policies.DisableAppUpdate = true;
     };
+    preservation.preserveAt."/persist".users.cl.directories = [ ".thunderbird" ];
   };
 }

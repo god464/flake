@@ -10,5 +10,12 @@ in
       enable = true;
       useBabelfish = true;
     };
+    preservation.preserveAt."/persist".users.cl.directories = [
+      ".local/share/fish"
+      ".cache/bat"
+      ".local/share/zoxide"
+      ".local/share/direnv"
+      ".config/gh"
+    ];
   };
 }

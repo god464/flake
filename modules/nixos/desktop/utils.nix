@@ -15,5 +15,8 @@ in
     };
     security.polkit.enable = true;
     environment.sessionVariables.NIXOS_OZONE_WL = "1";
+    preservation.preserveAt."/persist".users.cl.directories = [
+      ".local/share/zathura"
+    ];
   };
 }

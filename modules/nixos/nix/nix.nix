@@ -15,6 +15,11 @@ in
     };
   };
   config = {
+    preservation.preserveAt."/persist".users.cl.directories = [
+      ".cache/nix"
+      ".local/share/nix"
+      ".local/state/nix"
+    ];
     nix = {
       sshServe.enable = true;
       channel.enable = false;

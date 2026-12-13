@@ -11,5 +11,12 @@ in
       viAlias = true;
       defaultEditor = true;
     };
+    preservation.preserveAt."/persist".users.cl.directories = [
+      ".cache/nvim"
+      ".local/share/nvim"
+      ".local/state/nvim"
+      ".config/github-copilot"
+      ".omp"
+    ];
   };
 }

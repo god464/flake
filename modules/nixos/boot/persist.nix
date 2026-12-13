@@ -16,51 +16,27 @@ in
     preservation = {
       enable = true;
       preserveAt."/persist" = {
+        # /var/lib and /var/cache contain state from services without a module
+        # in this repository, so they stay whole. Feature-specific state lives
+        # in its own module and disappears when that module is disabled.
         directories = [
           "/var/lib"
           "/var/cache"
         ];
+        # Default to bindmount for directories. symlink is reserved for single
+        # files that must be created on the persistent volume (see preservation's
+        # random-seed example); every entry below is a directory.
         users.cl.directories = [
           {
             directory = "persist";
             mode = "0700";
           }
           {
-            directory = ".gnupg";
-            mode = "0700";
-          }
-          {
-            directory = ".ssh";
-            mode = "0700";
-          }
-          {
             directory = ".config/age";
             mode = "0700";
           }
-          ".cache/nvim"
           ".cache/pre-commit"
           ".cache/treefmt"
-          ".cache/bat"
-          ".cache/nix"
-          ".cache/noctalia"
-          ".local/share/fish"
-          ".local/share/nvim"
-          ".local/share/direnv"
-          ".local/share/zoxide"
-          ".local/share/nix"
-          ".local/state/nix"
-          ".local/state/nvim"
-          ".config/fcitx5"
-          ".local/state/noctalia"
-          ".local/state/wireplumber"
-          ".thunderbird"
-          ".config/github-copilot"
-          ".local/share/io.github.clash-verge-rev.clash-verge-rev"
-          ".cache/io.github.clash-verge-rev.clash-verge-rev"
-          ".local/share/zathura"
-          ".config/zen"
-          ".config/gh"
-          ".omp"
         ];
       };
     };

@@ -12,5 +12,9 @@ in
       tunMode = true;
       group = "wheel";
     };
+    preservation.preserveAt."/persist".users.cl.directories = [
+      ".local/share/io.github.clash-verge-rev.clash-verge-rev"
+      ".cache/io.github.clash-verge-rev.clash-verge-rev"
+    ];
   };
 }

@@ -10,5 +10,8 @@ in
       alsa.enable = true;
       wireplumber.enable = true;
     };
+    preservation.preserveAt."/persist".users.cl.directories = [
+      ".local/state/wireplumber"
+    ];
   };
 }
