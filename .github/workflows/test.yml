@@ -42,9 +42,10 @@ jobs:
       - name: Cachix
         uses: cachix/cachix-action@v18
         with:
+          cachixVersion: latest
           name: fufu
-          authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}
-          extraPullNames: nix-community, noctalia
+          authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'
+          extraPullNames: nix-community,noctalia
 
       - name: Build ${{ matrix.name }}
         run: nix build --print-build-logs --no-link ".#${{ matrix.attr }}"

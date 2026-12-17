@@ -35,7 +35,7 @@ jobs:
         name: automerge
         uses: 'god464/automerge-action@v1.0.8'
         with:
-          merge-labels: 'dependencies'
-          merge-method: 'squash'
-          update-labels: 'dependencies'
+          merge-labels: dependencies
+          merge-method: squash
+          update-labels: dependencies
           github-token: '${{ secrets.GITHUB_TOKEN }}'
