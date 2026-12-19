@@ -46,6 +46,7 @@ jobs:
           name: fufu
           authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'
           extraPullNames: nix-community,noctalia
+          useDaemon: false
 
       - name: Build ${{ matrix.name }}
         run: nix build --print-build-logs --no-link ".#${{ matrix.attr }}"
