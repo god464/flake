@@ -1,4 +1,5 @@
 {
+  inputs,
   config,
   lib,
   pkgs,
@@ -19,6 +20,7 @@ let
   cfg = config.boot'.boot;
 in
 {
+  imports = [ inputs.lanzaboote.nixosModules.lanzaboote ];
   options.boot'.boot = {
     para = mkListOfStr;
     availableKernelModules = mkListOfStr;
@@ -35,18 +37,27 @@ in
       kernelPackages = pkgs.linuxPackages_latest;
       loader = {
         efi.canTouchEfiVariables = true;
-        limine = mkIf hasDisplay {
-          enable = true;
-          efiSupport = true;
-          secureBoot = {
-            enable = true;
-            autoGenerateKeys = true;
-            autoEnrollKeys.enable = true;
-          };
-        };
         systemd-boot = {
           enable = !hasDisplay;
           editor = false;
+        };
+      };
+      lanzaboote = {
+        enable = true;
+        pkiBundle = "/var/lib/sbctl";
+        configurationLimit = 4;
+        autoGenerateKeys.enable = true;
+        autoEnrollKeys = {
+          enable = true;
+          includeFirmwareBuiltinKeys = true;
+        };
+        measuredBoot = {
+          enable = true;
+          pcrs = [
+            0
+            4
+            7
+          ];
         };
       };
       tmp.useTmpfs = true;

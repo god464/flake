@@ -40,6 +40,7 @@ in
             "https://cache.numtide.com"
             "https://fufu.cachix.org"
             "https://noctalia.cachix.org"
+            "https://devenv.cachix.org"
           ]
         );
         trusted-public-keys = mkAfter (
@@ -49,6 +50,7 @@ in
             "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g="
             "fufu.cachix.org-1:7p7+pGjJ8HdJGF+v0mp10BIUjBW8n+HU9iiLW9VgXrk="
             "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
+            "devenv.cachix.org-1:w1cLUi8dv3hnoSPGAuibQv+f9TZLr6cv/Hm9XgU50cw="
           ]
         );
         trusted-users = [ "@wheel" ];
