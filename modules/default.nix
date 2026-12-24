@@ -5,10 +5,10 @@ in
 {
   flake = {
     nixosModules.default = {
-      imports = listFilesRecursive ./nixos;
+      imports = lib.filter (lib.hasSuffix ".nix") (listFilesRecursive ./nixos);
     };
     homeModules.default = {
-      imports = listFilesRecursive ./home;
+      imports = lib.filter (lib.hasSuffix ".nix") (listFilesRecursive ./home);
     };
   };
 }

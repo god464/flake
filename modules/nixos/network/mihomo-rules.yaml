@@ -1,0 +1,645 @@
+rules:
+  - IP-CIDR,23.251.44.67/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.93/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.141/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.210/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.73/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.106/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.24/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.43/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.57/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.58/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.26/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.27/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.5/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.63/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.84/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.145/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.166/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.186/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.199/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.163/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.78/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.123/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.131/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.208/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.33/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.41/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.93/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.220/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.253/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.7/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.189/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.2/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.25/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.4/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.164/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.174/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.23/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.249/32,DIRECT,no-resolve
+  - IP-CIDR,172.67.136.35/32,DIRECT,no-resolve
+  - IP-CIDR,104.21.54.119/32,DIRECT,no-resolve
+  - IP-CIDR,162.159.152.61/32,DIRECT,no-resolve
+  - IP-CIDR,104.19.49.71/32,DIRECT,no-resolve
+  - IP-CIDR,198.41.208.74/32,DIRECT,no-resolve
+  - IP-CIDR,198.41.208.1/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.65/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.57/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.162/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.125/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.146.185/32,DIRECT,no-resolve
+  - IP-CIDR,104.18.88.233/32,DIRECT,no-resolve
+  - IP-CIDR,104.18.88.90/32,DIRECT,no-resolve
+  - IP-CIDR,104.19.49.122/32,DIRECT,no-resolve
+  - IP-CIDR,104.19.49.175/32,DIRECT,no-resolve
+  - IP-CIDR,162.159.134.230/32,DIRECT,no-resolve
+  - IP-CIDR,162.159.143.10/32,DIRECT,no-resolve
+  - IP-CIDR,162.159.143.119/32,DIRECT,no-resolve
+  - IP-CIDR,162.159.143.47/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.146.62/32,DIRECT,no-resolve
+  - IP-CIDR,104.18.43.48/32,DIRECT,no-resolve
+  - IP-CIDR,51.53.93.159/32,DIRECT,no-resolve
+  - IP-CIDR,4.193.126.248/32,DIRECT,no-resolve
+  - IP-CIDR,13.230.26.175/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.1/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.50/32,DIRECT,no-resolve
+  - IP-CIDR,198.41.208.120/32,DIRECT,no-resolve
+  - IP-CIDR,198.41.208.13/32,DIRECT,no-resolve
+  - IP-CIDR,104.16.248.225/32,DIRECT,no-resolve
+  - IP-CIDR,104.16.248.28/32,DIRECT,no-resolve
+  - IP-CIDR,104.16.248.68/32,DIRECT,no-resolve
+  - IP-CIDR,104.18.43.108/32,DIRECT,no-resolve
+  - IP-CIDR,162.159.143.110/32,DIRECT,no-resolve
+  - IP-CIDR,162.159.143.121/32,DIRECT,no-resolve
+  - IP-CIDR,162.159.143.206/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.20/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.68/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.83/32,DIRECT,no-resolve
+  - IP-CIDR,172.64.229.93/32,DIRECT,no-resolve
+  - IP-CIDR,198.41.208.153/32,DIRECT,no-resolve
+  - IP-CIDR,198.41.208.158/32,DIRECT,no-resolve
+  - IP-CIDR,198.41.208.210/32,DIRECT,no-resolve
+  - IP-CIDR,104.19.49.72/32,DIRECT,no-resolve
+  - IP-CIDR,162.159.143.155/32,DIRECT,no-resolve
+  - IP-CIDR,13.230.189.19/32,DIRECT,no-resolve
+  - IP-CIDR,70.153.83.82/32,DIRECT,no-resolve
+  - IP-CIDR,35.73.194.226/32,DIRECT,no-resolve
+  - IP-CIDR,104.208.98.9/32,DIRECT,no-resolve
+  - IP-CIDR,4.217.223.161/32,DIRECT,no-resolve
+  - IP-CIDR,18.141.230.92/32,DIRECT,no-resolve
+  - IP-CIDR,20.27.64.196/32,DIRECT,no-resolve
+  - IP-CIDR,13.158.53.140/32,DIRECT,no-resolve
+  - IP-CIDR,35.94.219.155/32,DIRECT,no-resolve
+  - IP-CIDR,20.230.246.46/32,DIRECT,no-resolve
+  - IP-CIDR,2401:3bc0:800:36::10/32,DIRECT,no-resolve
+  - IP-CIDR,203.10.99.68/32,DIRECT,no-resolve
+  - IP-CIDR,2605:8340:0:24::4/32,DIRECT,no-resolve
+  - IP-CIDR,162.251.161.155/32,DIRECT,no-resolve
+  - IP-CIDR,2a06:7e00:dac:3200::4/32,DIRECT,no-resolve
+  - IP-CIDR,85.159.93.147/32,DIRECT,no-resolve
+  - IP-CIDR,20.89.225.7/32,DIRECT,no-resolve
+  - IP-CIDR,172.197.203.152/32,DIRECT,no-resolve
+  - IP-CIDR,48.193.40.218/32,DIRECT,no-resolve
+  - IP-CIDR,48.198.72.225/32,DIRECT,no-resolve
+  - DOMAIN,nano-github.52iplc.com,DIRECT
+  - DOMAIN-SUFFIX,services.googleapis.cn,🚀 节点选择
+  - DOMAIN-SUFFIX,xn--ngstr-lra8j.com,🚀 节点选择
+  - DOMAIN,safebrowsing.urlsec.qq.com,DIRECT
+  - DOMAIN,safebrowsing.googleapis.com,DIRECT
+  - DOMAIN,developer.apple.com,🚀 节点选择
+  - DOMAIN-SUFFIX,digicert.com,🚀 节点选择
+  - DOMAIN,ocsp.apple.com,🚀 节点选择
+  - DOMAIN,ocsp.comodoca.com,🚀 节点选择
+  - DOMAIN,ocsp.usertrust.com,🚀 节点选择
+  - DOMAIN,ocsp.sectigo.com,🚀 节点选择
+  - DOMAIN,ocsp.verisign.net,🚀 节点选择
+  - DOMAIN-SUFFIX,apple-dns.net,🚀 节点选择
+  - DOMAIN,testflight.apple.com,🚀 节点选择
+  - DOMAIN,sandbox.itunes.apple.com,🚀 节点选择
+  - DOMAIN,itunes.apple.com,🚀 节点选择
+  - DOMAIN-SUFFIX,apps.apple.com,🚀 节点选择
+  - DOMAIN-SUFFIX,blobstore.apple.com,🚀 节点选择
+  - DOMAIN,cvws.icloud-content.com,🚀 节点选择
+  - DOMAIN-SUFFIX,mzstatic.com,DIRECT
+  - DOMAIN-SUFFIX,itunes.apple.com,DIRECT
+  - DOMAIN-SUFFIX,icloud.com,DIRECT
+  - DOMAIN-SUFFIX,icloud-content.com,DIRECT
+  - DOMAIN-SUFFIX,me.com,DIRECT
+  - DOMAIN-SUFFIX,aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,cdn20.com,DIRECT
+  - DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,akadns.net,DIRECT
+  - DOMAIN-SUFFIX,akamaiedge.net,DIRECT
+  - DOMAIN-SUFFIX,edgekey.net,DIRECT
+  - DOMAIN-SUFFIX,mwcloudcdn.com,DIRECT
+  - DOMAIN-SUFFIX,mwcname.com,DIRECT
+  - DOMAIN-SUFFIX,apple.com,DIRECT
+  - DOMAIN-SUFFIX,apple-cloudkit.com,DIRECT
+  - DOMAIN-SUFFIX,apple-mapkit.com,DIRECT
+  - DOMAIN,cn.bing.com,DIRECT
+  - DOMAIN-SUFFIX,126.com,DIRECT
+  - DOMAIN-SUFFIX,126.net,DIRECT
+  - DOMAIN-SUFFIX,127.net,DIRECT
+  - DOMAIN-SUFFIX,163.com,DIRECT
+  - DOMAIN-SUFFIX,360buyimg.com,DIRECT
+  - DOMAIN-SUFFIX,36kr.com,DIRECT
+  - DOMAIN-SUFFIX,acfun.tv,DIRECT
+  - DOMAIN-SUFFIX,air-matters.com,DIRECT
+  - DOMAIN-SUFFIX,aixifan.com,DIRECT
+  - DOMAIN-KEYWORD,alicdn,DIRECT
+  - DOMAIN-KEYWORD,alipay,DIRECT
+  - DOMAIN-KEYWORD,taobao,DIRECT
+  - DOMAIN-SUFFIX,amap.com,DIRECT
+  - DOMAIN-SUFFIX,autonavi.com,DIRECT
+  - DOMAIN-KEYWORD,baidu,DIRECT
+  - DOMAIN-SUFFIX,bdimg.com,DIRECT
+  - DOMAIN-SUFFIX,bdstatic.com,DIRECT
+  - DOMAIN-SUFFIX,bilibili.com,DIRECT
+  - DOMAIN-SUFFIX,bilivideo.com,DIRECT
+  - DOMAIN-SUFFIX,caiyunapp.com,DIRECT
+  - DOMAIN-SUFFIX,clouddn.com,DIRECT
+  - DOMAIN-SUFFIX,cnbeta.com,DIRECT
+  - DOMAIN-SUFFIX,cnbetacdn.com,DIRECT
+  - DOMAIN-SUFFIX,cootekservice.com,DIRECT
+  - DOMAIN-SUFFIX,csdn.net,DIRECT
+  - DOMAIN-SUFFIX,ctrip.com,DIRECT
+  - DOMAIN-SUFFIX,dgtle.com,DIRECT
+  - DOMAIN-SUFFIX,dianping.com,DIRECT
+  - DOMAIN-SUFFIX,douban.com,DIRECT
+  - DOMAIN-SUFFIX,doubanio.com,DIRECT
+  - DOMAIN-SUFFIX,duokan.com,DIRECT
+  - DOMAIN-SUFFIX,easou.com,DIRECT
+  - DOMAIN-SUFFIX,ele.me,DIRECT
+  - DOMAIN-SUFFIX,feng.com,DIRECT
+  - DOMAIN-SUFFIX,fir.im,DIRECT
+  - DOMAIN-SUFFIX,frdic.com,DIRECT
+  - DOMAIN-SUFFIX,g-cores.com,DIRECT
+  - DOMAIN-SUFFIX,godic.net,DIRECT
+  - DOMAIN-SUFFIX,gtimg.com,DIRECT
+  - DOMAIN,cdn.hockeyapp.net,DIRECT
+  - DOMAIN-SUFFIX,hongxiu.com,DIRECT
+  - DOMAIN-SUFFIX,hxcdn.net,DIRECT
+  - DOMAIN-SUFFIX,iciba.com,DIRECT
+  - DOMAIN-SUFFIX,ifeng.com,DIRECT
+  - DOMAIN-SUFFIX,ifengimg.com,DIRECT
+  - DOMAIN-SUFFIX,ipip.net,DIRECT
+  - DOMAIN-SUFFIX,iqiyi.com,DIRECT
+  - DOMAIN-SUFFIX,jd.com,DIRECT
+  - DOMAIN-SUFFIX,jianshu.com,DIRECT
+  - DOMAIN-SUFFIX,knewone.com,DIRECT
+  - DOMAIN-SUFFIX,le.com,DIRECT
+  - DOMAIN-SUFFIX,lecloud.com,DIRECT
+  - DOMAIN-SUFFIX,lemicp.com,DIRECT
+  - DOMAIN-SUFFIX,licdn.com,DIRECT
+  - DOMAIN-SUFFIX,luoo.net,DIRECT
+  - DOMAIN-SUFFIX,meituan.com,DIRECT
+  - DOMAIN-SUFFIX,meituan.net,DIRECT
+  - DOMAIN-SUFFIX,mi.com,DIRECT
+  - DOMAIN-SUFFIX,miaopai.com,DIRECT
+  - DOMAIN-SUFFIX,microsoft.com,DIRECT
+  - DOMAIN-SUFFIX,microsoftonline.com,DIRECT
+  - DOMAIN-SUFFIX,miui.com,DIRECT
+  - DOMAIN-SUFFIX,miwifi.com,DIRECT
+  - DOMAIN-SUFFIX,mob.com,DIRECT
+  - DOMAIN-SUFFIX,netease.com,DIRECT
+  - DOMAIN-SUFFIX,office.com,DIRECT
+  - DOMAIN-SUFFIX,office365.com,DIRECT
+  - DOMAIN-KEYWORD,officecdn,DIRECT
+  - DOMAIN-SUFFIX,oschina.net,DIRECT
+  - DOMAIN-SUFFIX,ppsimg.com,DIRECT
+  - DOMAIN-SUFFIX,pstatp.com,DIRECT
+  - DOMAIN-SUFFIX,qcloud.com,DIRECT
+  - DOMAIN-SUFFIX,qdaily.com,DIRECT
+  - DOMAIN-SUFFIX,qdmm.com,DIRECT
+  - DOMAIN-SUFFIX,qhimg.com,DIRECT
+  - DOMAIN-SUFFIX,qhres.com,DIRECT
+  - DOMAIN-SUFFIX,qidian.com,DIRECT
+  - DOMAIN-SUFFIX,qihucdn.com,DIRECT
+  - DOMAIN-SUFFIX,qiniu.com,DIRECT
+  - DOMAIN-SUFFIX,qiniucdn.com,DIRECT
+  - DOMAIN-SUFFIX,qiyipic.com,DIRECT
+  - DOMAIN-SUFFIX,qq.com,DIRECT
+  - DOMAIN-SUFFIX,qqurl.com,DIRECT
+  - DOMAIN-SUFFIX,rarbg.to,DIRECT
+  - DOMAIN-SUFFIX,ruguoapp.com,DIRECT
+  - DOMAIN-SUFFIX,segmentfault.com,DIRECT
+  - DOMAIN-SUFFIX,sinaapp.com,DIRECT
+  - DOMAIN-SUFFIX,smzdm.com,DIRECT
+  - DOMAIN-SUFFIX,snapdrop.net,DIRECT
+  - DOMAIN-SUFFIX,sogou.com,DIRECT
+  - DOMAIN-SUFFIX,sogoucdn.com,DIRECT
+  - DOMAIN-SUFFIX,sohu.com,DIRECT
+  - DOMAIN-SUFFIX,soku.com,DIRECT
+  - DOMAIN-SUFFIX,speedtest.net,DIRECT
+  - DOMAIN-SUFFIX,sspai.com,DIRECT
+  - DOMAIN-SUFFIX,suning.com,DIRECT
+  - DOMAIN-SUFFIX,taobao.com,DIRECT
+  - DOMAIN-SUFFIX,tencent.com,DIRECT
+  - DOMAIN-SUFFIX,tenpay.com,DIRECT
+  - DOMAIN-SUFFIX,tianyancha.com,DIRECT
+  - DOMAIN-SUFFIX,tmall.com,DIRECT
+  - DOMAIN-SUFFIX,tudou.com,DIRECT
+  - DOMAIN-SUFFIX,umetrip.com,DIRECT
+  - DOMAIN-SUFFIX,upaiyun.com,DIRECT
+  - DOMAIN-SUFFIX,upyun.com,DIRECT
+  - DOMAIN-SUFFIX,veryzhun.com,DIRECT
+  - DOMAIN-SUFFIX,weather.com,DIRECT
+  - DOMAIN-SUFFIX,weibo.com,DIRECT
+  - DOMAIN-SUFFIX,xiami.com,DIRECT
+  - DOMAIN-SUFFIX,xiami.net,DIRECT
+  - DOMAIN-SUFFIX,xiaomicp.com,DIRECT
+  - DOMAIN-SUFFIX,ximalaya.com,DIRECT
+  - DOMAIN-SUFFIX,xmcdn.com,DIRECT
+  - DOMAIN-SUFFIX,xunlei.com,DIRECT
+  - DOMAIN-SUFFIX,yhd.com,DIRECT
+  - DOMAIN-SUFFIX,yihaodianimg.com,DIRECT
+  - DOMAIN-SUFFIX,yinxiang.com,DIRECT
+  - DOMAIN-SUFFIX,ykimg.com,DIRECT
+  - DOMAIN-SUFFIX,youdao.com,DIRECT
+  - DOMAIN-SUFFIX,youku.com,DIRECT
+  - DOMAIN-SUFFIX,zealer.com,DIRECT
+  - DOMAIN-SUFFIX,zhihu.com,DIRECT
+  - DOMAIN-SUFFIX,zhimg.com,DIRECT
+  - DOMAIN-SUFFIX,zimuzu.tv,DIRECT
+  - DOMAIN-SUFFIX,zoho.com,DIRECT
+  - DOMAIN-SUFFIX,api.pandalive.co.kr,DIRECT
+  - DOMAIN,steamcdn-a.akamaihd.net,DIRECT
+  - DOMAIN-SUFFIX,cm.steampowered.com,DIRECT
+  - DOMAIN-SUFFIX,steamserver.net,DIRECT
+  - IP-CIDR,45.121.184.0/24,DIRECT
+  - IP-CIDR,103.10.124.0/23,DIRECT
+  - IP-CIDR,103.28.54.0/24,DIRECT
+  - IP-CIDR,146.66.152.0/24,DIRECT
+  - IP-CIDR,146.66.155.0/24,DIRECT
+  - IP-CIDR,153.254.86.0/24,DIRECT
+  - IP-CIDR,155.133.224.0/22,DIRECT
+  - IP-CIDR,155.133.230.0/24,DIRECT
+  - IP-CIDR,155.133.232.0/23,DIRECT
+  - IP-CIDR,155.133.234.0/24,DIRECT
+  - IP-CIDR,155.133.236.0/22,DIRECT
+  - IP-CIDR,155.133.240.0/23,DIRECT
+  - IP-CIDR,155.133.244.0/23,DIRECT
+  - IP-CIDR,155.133.246.0/24,DIRECT
+  - IP-CIDR,155.133.248.0/21,DIRECT
+  - IP-CIDR,162.254.192.0/21,DIRECT
+  - IP-CIDR,185.25.182.0/23,DIRECT
+  - IP-CIDR,190.217.32.0/22,DIRECT
+  - IP-CIDR,192.69.96.0/22,DIRECT
+  - IP-CIDR,205.196.6.0/24,DIRECT
+  - IP-CIDR,208.64.200.0/22,DIRECT
+  - IP-CIDR,208.78.164.0/22,DIRECT
+  - IP-CIDR,205.185.194.0/24,DIRECT
+  - DOMAIN-KEYWORD,amazon,🚀 节点选择
+  - DOMAIN-KEYWORD,google,🚀 节点选择
+  - DOMAIN-KEYWORD,gmail,🚀 节点选择
+  - DOMAIN-KEYWORD,youtube,🚀 节点选择
+  - DOMAIN-KEYWORD,facebook,🚀 节点选择
+  - DOMAIN-SUFFIX,fb.me,🚀 节点选择
+  - DOMAIN-SUFFIX,fbcdn.net,🚀 节点选择
+  - DOMAIN-KEYWORD,twitter,🚀 节点选择
+  - DOMAIN-KEYWORD,instagram,🚀 节点选择
+  - DOMAIN-KEYWORD,dropbox,🚀 节点选择
+  - DOMAIN-SUFFIX,twimg.com,🚀 节点选择
+  - DOMAIN-KEYWORD,blogspot,🚀 节点选择
+  - DOMAIN-SUFFIX,youtu.be,🚀 节点选择
+  - DOMAIN-KEYWORD,whatsapp,🚀 节点选择
+  - DOMAIN-KEYWORD,admarvel,REJECT
+  - DOMAIN-KEYWORD,admaster,REJECT
+  - DOMAIN-KEYWORD,adsage,REJECT
+  - DOMAIN-KEYWORD,adsmogo,REJECT
+  - DOMAIN-KEYWORD,adsrvmedia,REJECT
+  - DOMAIN-KEYWORD,adwords,REJECT
+  - DOMAIN-KEYWORD,adservice,REJECT
+  - DOMAIN-SUFFIX,appsflyer.com,REJECT
+  - DOMAIN-KEYWORD,domob,REJECT
+  - DOMAIN-SUFFIX,doubleclick.net,REJECT
+  - DOMAIN-KEYWORD,duomeng,REJECT
+  - DOMAIN-KEYWORD,dwtrack,REJECT
+  - DOMAIN-KEYWORD,guanggao,REJECT
+  - DOMAIN-KEYWORD,lianmeng,REJECT
+  - DOMAIN-SUFFIX,mmstat.com,REJECT
+  - DOMAIN-KEYWORD,mopub,REJECT
+  - DOMAIN-KEYWORD,omgmta,REJECT
+  - DOMAIN-KEYWORD,openx,REJECT
+  - DOMAIN-KEYWORD,partnerad,REJECT
+  - DOMAIN-KEYWORD,pingfore,REJECT
+  - DOMAIN-KEYWORD,supersonicads,REJECT
+  - DOMAIN-KEYWORD,uedas,REJECT
+  - DOMAIN-KEYWORD,umeng,REJECT
+  - DOMAIN-KEYWORD,usage,REJECT
+  - DOMAIN-SUFFIX,vungle.com,REJECT
+  - DOMAIN-KEYWORD,wlmonitor,REJECT
+  - DOMAIN-KEYWORD,zjtoolbar,REJECT
+  - DOMAIN-SUFFIX,9to5mac.com,🚀 节点选择
+  - DOMAIN-SUFFIX,abpchina.org,🚀 节点选择
+  - DOMAIN-SUFFIX,adblockplus.org,🚀 节点选择
+  - DOMAIN-SUFFIX,adobe.com,🚀 节点选择
+  - DOMAIN-SUFFIX,akamaized.net,🚀 节点选择
+  - DOMAIN-SUFFIX,alfredapp.com,🚀 节点选择
+  - DOMAIN-SUFFIX,amplitude.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ampproject.org,🚀 节点选择
+  - DOMAIN-SUFFIX,android.com,🚀 节点选择
+  - DOMAIN-SUFFIX,angularjs.org,🚀 节点选择
+  - DOMAIN-SUFFIX,aolcdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,apkpure.com,🚀 节点选择
+  - DOMAIN-SUFFIX,appledaily.com,🚀 节点选择
+  - DOMAIN-SUFFIX,appshopper.com,🚀 节点选择
+  - DOMAIN-SUFFIX,appspot.com,🚀 节点选择
+  - DOMAIN-SUFFIX,arcgis.com,🚀 节点选择
+  - DOMAIN-SUFFIX,archive.org,🚀 节点选择
+  - DOMAIN-SUFFIX,armorgames.com,🚀 节点选择
+  - DOMAIN-SUFFIX,aspnetcdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,att.com,🚀 节点选择
+  - DOMAIN-SUFFIX,awsstatic.com,🚀 节点选择
+  - DOMAIN-SUFFIX,azureedge.net,🚀 节点选择
+  - DOMAIN-SUFFIX,azurewebsites.net,🚀 节点选择
+  - DOMAIN-SUFFIX,bing.com,🚀 节点选择
+  - DOMAIN-SUFFIX,bintray.com,🚀 节点选择
+  - DOMAIN-SUFFIX,bit.com,🚀 节点选择
+  - DOMAIN-SUFFIX,bit.ly,🚀 节点选择
+  - DOMAIN-SUFFIX,bitbucket.org,🚀 节点选择
+  - DOMAIN-SUFFIX,bjango.com,🚀 节点选择
+  - DOMAIN-SUFFIX,bkrtx.com,🚀 节点选择
+  - DOMAIN-SUFFIX,blog.com,🚀 节点选择
+  - DOMAIN-SUFFIX,blogcdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,blogger.com,🚀 节点选择
+  - DOMAIN-SUFFIX,blogsmithmedia.com,🚀 节点选择
+  - DOMAIN-SUFFIX,blogspot.com,🚀 节点选择
+  - DOMAIN-SUFFIX,blogspot.hk,🚀 节点选择
+  - DOMAIN-SUFFIX,bloomberg.com,🚀 节点选择
+  - DOMAIN-SUFFIX,box.com,🚀 节点选择
+  - DOMAIN-SUFFIX,box.net,🚀 节点选择
+  - DOMAIN-SUFFIX,cachefly.net,🚀 节点选择
+  - DOMAIN-SUFFIX,chromium.org,🚀 节点选择
+  - DOMAIN-SUFFIX,cl.ly,🚀 节点选择
+  - DOMAIN-SUFFIX,cloudflare.com,🚀 节点选择
+  - DOMAIN-SUFFIX,cloudfront.net,🚀 节点选择
+  - DOMAIN-SUFFIX,cloudmagic.com,🚀 节点选择
+  - DOMAIN-SUFFIX,cmail19.com,🚀 节点选择
+  - DOMAIN-SUFFIX,cnet.com,🚀 节点选择
+  - DOMAIN-SUFFIX,cocoapods.org,🚀 节点选择
+  - DOMAIN-SUFFIX,comodoca.com,🚀 节点选择
+  - DOMAIN-SUFFIX,crashlytics.com,🚀 节点选择
+  - DOMAIN-SUFFIX,culturedcode.com,🚀 节点选择
+  - DOMAIN-SUFFIX,d.pr,🚀 节点选择
+  - DOMAIN-SUFFIX,danilo.to,🚀 节点选择
+  - DOMAIN-SUFFIX,dayone.me,🚀 节点选择
+  - DOMAIN-SUFFIX,db.tt,🚀 节点选择
+  - DOMAIN-SUFFIX,deskconnect.com,🚀 节点选择
+  - DOMAIN-SUFFIX,disq.us,🚀 节点选择
+  - DOMAIN-SUFFIX,disqus.com,🚀 节点选择
+  - DOMAIN-SUFFIX,disquscdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,dnsimple.com,🚀 节点选择
+  - DOMAIN-SUFFIX,docker.com,🚀 节点选择
+  - DOMAIN-SUFFIX,dribbble.com,🚀 节点选择
+  - DOMAIN-SUFFIX,droplr.com,🚀 节点选择
+  - DOMAIN-SUFFIX,duckduckgo.com,🚀 节点选择
+  - DOMAIN-SUFFIX,dueapp.com,🚀 节点选择
+  - DOMAIN-SUFFIX,dytt8.net,🚀 节点选择
+  - DOMAIN-SUFFIX,edgecastcdn.net,🚀 节点选择
+  - DOMAIN-SUFFIX,edgekey.net,🚀 节点选择
+  - DOMAIN-SUFFIX,edgesuite.net,🚀 节点选择
+  - DOMAIN-SUFFIX,engadget.com,🚀 节点选择
+  - DOMAIN-SUFFIX,entrust.net,🚀 节点选择
+  - DOMAIN-SUFFIX,eurekavpt.com,🚀 节点选择
+  - DOMAIN-SUFFIX,evernote.com,🚀 节点选择
+  - DOMAIN-SUFFIX,fabric.io,🚀 节点选择
+  - DOMAIN-SUFFIX,fast.com,🚀 节点选择
+  - DOMAIN-SUFFIX,fastly.net,🚀 节点选择
+  - DOMAIN-SUFFIX,fc2.com,🚀 节点选择
+  - DOMAIN-SUFFIX,feedburner.com,🚀 节点选择
+  - DOMAIN-SUFFIX,feedly.com,🚀 节点选择
+  - DOMAIN-SUFFIX,feedsportal.com,🚀 节点选择
+  - DOMAIN-SUFFIX,fiftythree.com,🚀 节点选择
+  - DOMAIN-SUFFIX,firebaseio.com,🚀 节点选择
+  - DOMAIN-SUFFIX,flexibits.com,🚀 节点选择
+  - DOMAIN-SUFFIX,flickr.com,🚀 节点选择
+  - DOMAIN-SUFFIX,flipboard.com,🚀 节点选择
+  - DOMAIN-SUFFIX,g.co,🚀 节点选择
+  - DOMAIN-SUFFIX,gabia.net,🚀 节点选择
+  - DOMAIN-SUFFIX,geni.us,🚀 节点选择
+  - DOMAIN-SUFFIX,gfx.ms,🚀 节点选择
+  - DOMAIN-SUFFIX,ggpht.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ghostnoteapp.com,🚀 节点选择
+  - DOMAIN-SUFFIX,git.io,🚀 节点选择
+  - DOMAIN-KEYWORD,github,🚀 节点选择
+  - DOMAIN-SUFFIX,globalsign.com,🚀 节点选择
+  - DOMAIN-SUFFIX,gmodules.com,🚀 节点选择
+  - DOMAIN-SUFFIX,godaddy.com,🚀 节点选择
+  - DOMAIN-SUFFIX,golang.org,🚀 节点选择
+  - DOMAIN-SUFFIX,gongm.in,🚀 节点选择
+  - DOMAIN-SUFFIX,goo.gl,🚀 节点选择
+  - DOMAIN-SUFFIX,goodreaders.com,🚀 节点选择
+  - DOMAIN-SUFFIX,goodreads.com,🚀 节点选择
+  - DOMAIN-SUFFIX,gravatar.com,🚀 节点选择
+  - DOMAIN-SUFFIX,gstatic.com,🚀 节点选择
+  - DOMAIN-SUFFIX,gvt0.com,🚀 节点选择
+  - DOMAIN-SUFFIX,hockeyapp.net,🚀 节点选择
+  - DOMAIN-SUFFIX,hotmail.com,🚀 节点选择
+  - DOMAIN-SUFFIX,icons8.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ifixit.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ift.tt,🚀 节点选择
+  - DOMAIN-SUFFIX,ifttt.com,🚀 节点选择
+  - DOMAIN-SUFFIX,iherb.com,🚀 节点选择
+  - DOMAIN-SUFFIX,imageshack.us,🚀 节点选择
+  - DOMAIN-SUFFIX,img.ly,🚀 节点选择
+  - DOMAIN-SUFFIX,imgur.com,🚀 节点选择
+  - DOMAIN-SUFFIX,imore.com,🚀 节点选择
+  - DOMAIN-SUFFIX,instapaper.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ipn.li,🚀 节点选择
+  - DOMAIN-SUFFIX,is.gd,🚀 节点选择
+  - DOMAIN-SUFFIX,issuu.com,🚀 节点选择
+  - DOMAIN-SUFFIX,itgonglun.com,🚀 节点选择
+  - DOMAIN-SUFFIX,itun.es,🚀 节点选择
+  - DOMAIN-SUFFIX,ixquick.com,🚀 节点选择
+  - DOMAIN-SUFFIX,j.mp,🚀 节点选择
+  - DOMAIN-SUFFIX,js.revsci.net,🚀 节点选择
+  - DOMAIN-SUFFIX,jshint.com,🚀 节点选择
+  - DOMAIN-SUFFIX,jtvnw.net,🚀 节点选择
+  - DOMAIN-SUFFIX,justgetflux.com,🚀 节点选择
+  - DOMAIN-SUFFIX,kat.cr,🚀 节点选择
+  - DOMAIN-SUFFIX,klip.me,🚀 节点选择
+  - DOMAIN-SUFFIX,libsyn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,linkedin.com,🚀 节点选择
+  - DOMAIN-SUFFIX,line-apps.com,🚀 节点选择
+  - DOMAIN-SUFFIX,linode.com,🚀 节点选择
+  - DOMAIN-SUFFIX,lithium.com,🚀 节点选择
+  - DOMAIN-SUFFIX,littlehj.com,🚀 节点选择
+  - DOMAIN-SUFFIX,live.com,🚀 节点选择
+  - DOMAIN-SUFFIX,live.net,🚀 节点选择
+  - DOMAIN-SUFFIX,livefilestore.com,🚀 节点选择
+  - DOMAIN-SUFFIX,llnwd.net,🚀 节点选择
+  - DOMAIN-SUFFIX,macid.co,🚀 节点选择
+  - DOMAIN-SUFFIX,macromedia.com,🚀 节点选择
+  - DOMAIN-SUFFIX,macrumors.com,🚀 节点选择
+  - DOMAIN-SUFFIX,mashable.com,🚀 节点选择
+  - DOMAIN-SUFFIX,mathjax.org,🚀 节点选择
+  - DOMAIN-SUFFIX,medium.com,🚀 节点选择
+  - DOMAIN-SUFFIX,mega.co.nz,🚀 节点选择
+  - DOMAIN-SUFFIX,mega.nz,🚀 节点选择
+  - DOMAIN-SUFFIX,megaupload.com,🚀 节点选择
+  - DOMAIN-SUFFIX,microsofttranslator.com,🚀 节点选择
+  - DOMAIN-SUFFIX,mindnode.com,🚀 节点选择
+  - DOMAIN-SUFFIX,mobile01.com,🚀 节点选择
+  - DOMAIN-SUFFIX,modmyi.com,🚀 节点选择
+  - DOMAIN-SUFFIX,msedge.net,🚀 节点选择
+  - DOMAIN-SUFFIX,myfontastic.com,🚀 节点选择
+  - DOMAIN-SUFFIX,name.com,🚀 节点选择
+  - DOMAIN-SUFFIX,nextmedia.com,🚀 节点选择
+  - DOMAIN-SUFFIX,nsstatic.net,🚀 节点选择
+  - DOMAIN-SUFFIX,nssurge.com,🚀 节点选择
+  - DOMAIN-SUFFIX,nyt.com,🚀 节点选择
+  - DOMAIN-SUFFIX,nytimes.com,🚀 节点选择
+  - DOMAIN-SUFFIX,omnigroup.com,🚀 节点选择
+  - DOMAIN-SUFFIX,onedrive.com,🚀 节点选择
+  - DOMAIN-SUFFIX,onenote.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ooyala.com,🚀 节点选择
+  - DOMAIN-SUFFIX,openvpn.net,🚀 节点选择
+  - DOMAIN-SUFFIX,openwrt.org,🚀 节点选择
+  - DOMAIN-SUFFIX,orkut.com,🚀 节点选择
+  - DOMAIN-SUFFIX,osxdaily.com,🚀 节点选择
+  - DOMAIN-SUFFIX,outlook.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ow.ly,🚀 节点选择
+  - DOMAIN-SUFFIX,paddleapi.com,🚀 节点选择
+  - DOMAIN-SUFFIX,parallels.com,🚀 节点选择
+  - DOMAIN-SUFFIX,parse.com,🚀 节点选择
+  - DOMAIN-SUFFIX,pdfexpert.com,🚀 节点选择
+  - DOMAIN-SUFFIX,periscope.tv,🚀 节点选择
+  - DOMAIN-SUFFIX,pinboard.in,🚀 节点选择
+  - DOMAIN-SUFFIX,pinterest.com,🚀 节点选择
+  - DOMAIN-SUFFIX,pixelmator.com,🚀 节点选择
+  - DOMAIN-SUFFIX,pixiv.net,🚀 节点选择
+  - DOMAIN-SUFFIX,playpcesor.com,🚀 节点选择
+  - DOMAIN-SUFFIX,playstation.com,🚀 节点选择
+  - DOMAIN-SUFFIX,playstation.com.hk,🚀 节点选择
+  - DOMAIN-SUFFIX,playstation.net,🚀 节点选择
+  - DOMAIN-SUFFIX,playstationnetwork.com,🚀 节点选择
+  - DOMAIN-SUFFIX,pushwoosh.com,🚀 节点选择
+  - DOMAIN-SUFFIX,rime.im,🚀 节点选择
+  - DOMAIN-SUFFIX,servebom.com,🚀 节点选择
+  - DOMAIN-SUFFIX,sfx.ms,🚀 节点选择
+  - DOMAIN-SUFFIX,shadowsocks.org,🚀 节点选择
+  - DOMAIN-SUFFIX,sharethis.com,🚀 节点选择
+  - DOMAIN-SUFFIX,shazam.com,🚀 节点选择
+  - DOMAIN-SUFFIX,skype.com,🚀 节点选择
+  - DOMAIN-SUFFIX,smartdns🚀 节点选择.com,🚀 节点选择
+  - DOMAIN-SUFFIX,smartmailcloud.com,🚀 节点选择
+  - DOMAIN-SUFFIX,sndcdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,sony.com,🚀 节点选择
+  - DOMAIN-SUFFIX,soundcloud.com,🚀 节点选择
+  - DOMAIN-SUFFIX,sourceforge.net,🚀 节点选择
+  - DOMAIN-SUFFIX,spotify.com,🚀 节点选择
+  - DOMAIN-SUFFIX,squarespace.com,🚀 节点选择
+  - DOMAIN-SUFFIX,sstatic.net,🚀 节点选择
+  - DOMAIN-SUFFIX,st.luluku.pw,🚀 节点选择
+  - DOMAIN-SUFFIX,stackoverflow.com,🚀 节点选择
+  - DOMAIN-SUFFIX,startpage.com,🚀 节点选择
+  - DOMAIN-SUFFIX,staticflickr.com,🚀 节点选择
+  - DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择
+  - DOMAIN-SUFFIX,symauth.com,🚀 节点选择
+  - DOMAIN-SUFFIX,symcb.com,🚀 节点选择
+  - DOMAIN-SUFFIX,symcd.com,🚀 节点选择
+  - DOMAIN-SUFFIX,tapbots.com,🚀 节点选择
+  - DOMAIN-SUFFIX,tapbots.net,🚀 节点选择
+  - DOMAIN-SUFFIX,tdesktop.com,🚀 节点选择
+  - DOMAIN-SUFFIX,techcrunch.com,🚀 节点选择
+  - DOMAIN-SUFFIX,techsmith.com,🚀 节点选择
+  - DOMAIN-SUFFIX,thepiratebay.org,🚀 节点选择
+  - DOMAIN-SUFFIX,theverge.com,🚀 节点选择
+  - DOMAIN-SUFFIX,time.com,🚀 节点选择
+  - DOMAIN-SUFFIX,timeinc.net,🚀 节点选择
+  - DOMAIN-SUFFIX,tiny.cc,🚀 节点选择
+  - DOMAIN-SUFFIX,tinypic.com,🚀 节点选择
+  - DOMAIN-SUFFIX,tmblr.co,🚀 节点选择
+  - DOMAIN-SUFFIX,todoist.com,🚀 节点选择
+  - DOMAIN-SUFFIX,trello.com,🚀 节点选择
+  - DOMAIN-SUFFIX,trustasiassl.com,🚀 节点选择
+  - DOMAIN-SUFFIX,tumblr.co,🚀 节点选择
+  - DOMAIN-SUFFIX,tumblr.com,🚀 节点选择
+  - DOMAIN-SUFFIX,tweetdeck.com,🚀 节点选择
+  - DOMAIN-SUFFIX,tweetmarker.net,🚀 节点选择
+  - DOMAIN-SUFFIX,twitch.tv,🚀 节点选择
+  - DOMAIN-SUFFIX,txmblr.com,🚀 节点选择
+  - DOMAIN-SUFFIX,typekit.net,🚀 节点选择
+  - DOMAIN-SUFFIX,ubertags.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ublock.org,🚀 节点选择
+  - DOMAIN-SUFFIX,ubnt.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ulyssesapp.com,🚀 节点选择
+  - DOMAIN-SUFFIX,urchin.com,🚀 节点选择
+  - DOMAIN-SUFFIX,usertrust.com,🚀 节点选择
+  - DOMAIN-SUFFIX,v.gd,🚀 节点选择
+  - DOMAIN-SUFFIX,v2ex.com,🚀 节点选择
+  - DOMAIN-SUFFIX,vimeo.com,🚀 节点选择
+  - DOMAIN-SUFFIX,vimeocdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,vine.co,🚀 节点选择
+  - DOMAIN-SUFFIX,vivaldi.com,🚀 节点选择
+  - DOMAIN-SUFFIX,vox-cdn.com,🚀 节点选择
+  - DOMAIN-SUFFIX,vsco.co,🚀 节点选择
+  - DOMAIN-SUFFIX,vultr.com,🚀 节点选择
+  - DOMAIN-SUFFIX,w.org,🚀 节点选择
+  - DOMAIN-SUFFIX,w3schools.com,🚀 节点选择
+  - DOMAIN-SUFFIX,webtype.com,🚀 节点选择
+  - DOMAIN-SUFFIX,wikiwand.com,🚀 节点选择
+  - DOMAIN-SUFFIX,wikileaks.org,🚀 节点选择
+  - DOMAIN-SUFFIX,wikimedia.org,🚀 节点选择
+  - DOMAIN-SUFFIX,wikipedia.com,🚀 节点选择
+  - DOMAIN-SUFFIX,wikipedia.org,🚀 节点选择
+  - DOMAIN-SUFFIX,windows.com,🚀 节点选择
+  - DOMAIN-SUFFIX,windows.net,🚀 节点选择
+  - DOMAIN-SUFFIX,wire.com,🚀 节点选择
+  - DOMAIN-SUFFIX,wordpress.com,🚀 节点选择
+  - DOMAIN-SUFFIX,workflowy.com,🚀 节点选择
+  - DOMAIN-SUFFIX,wp.com,🚀 节点选择
+  - DOMAIN-SUFFIX,wsj.com,🚀 节点选择
+  - DOMAIN-SUFFIX,wsj.net,🚀 节点选择
+  - DOMAIN-SUFFIX,xda-developers.com,🚀 节点选择
+  - DOMAIN-SUFFIX,xeeno.com,🚀 节点选择
+  - DOMAIN-SUFFIX,xiti.com,🚀 节点选择
+  - DOMAIN-SUFFIX,yahoo.com,🚀 节点选择
+  - DOMAIN-SUFFIX,yimg.com,🚀 节点选择
+  - DOMAIN-SUFFIX,ying.com,🚀 节点选择
+  - DOMAIN-SUFFIX,yoyo.org,🚀 节点选择
+  - DOMAIN-SUFFIX,ytimg.com,🚀 节点选择
+  - DOMAIN-SUFFIX,telegra.ph,🚀 节点选择
+  - DOMAIN-SUFFIX,telegram.org,🚀 节点选择
+  - IP-CIDR,91.108.4.0/22,🚀 节点选择,no-resolve
+  - IP-CIDR,91.108.8.0/21,🚀 节点选择,no-resolve
+  - IP-CIDR,91.108.16.0/22,🚀 节点选择,no-resolve
+  - IP-CIDR,91.108.56.0/22,🚀 节点选择,no-resolve
+  - IP-CIDR,149.154.160.0/20,🚀 节点选择,no-resolve
+  - IP-CIDR6,2001:67c:4e8::/48,🚀 节点选择,no-resolve
+  - IP-CIDR6,2001:b28:f23d::/48,🚀 节点选择,no-resolve
+  - IP-CIDR6,2001:b28:f23f::/48,🚀 节点选择,no-resolve
+  - IP-CIDR,120.232.181.162/32,🚀 节点选择,no-resolve
+  - IP-CIDR,120.241.147.226/32,🚀 节点选择,no-resolve
+  - IP-CIDR,120.253.253.226/32,🚀 节点选择,no-resolve
+  - IP-CIDR,120.253.255.162/32,🚀 节点选择,no-resolve
+  - IP-CIDR,120.253.255.34/32,🚀 节点选择,no-resolve
+  - IP-CIDR,120.253.255.98/32,🚀 节点选择,no-resolve
+  - IP-CIDR,180.163.150.162/32,🚀 节点选择,no-resolve
+  - IP-CIDR,180.163.150.34/32,🚀 节点选择,no-resolve
+  - IP-CIDR,180.163.151.162/32,🚀 节点选择,no-resolve
+  - IP-CIDR,180.163.151.34/32,🚀 节点选择,no-resolve
+  - IP-CIDR,203.208.39.0/24,🚀 节点选择,no-resolve
+  - IP-CIDR,203.208.40.0/24,🚀 节点选择,no-resolve
+  - IP-CIDR,203.208.41.0/24,🚀 节点选择,no-resolve
+  - IP-CIDR,203.208.43.0/24,🚀 节点选择,no-resolve
+  - IP-CIDR,203.208.50.0/24,🚀 节点选择,no-resolve
+  - IP-CIDR,220.181.174.162/32,🚀 节点选择,no-resolve
+  - IP-CIDR,220.181.174.226/32,🚀 节点选择,no-resolve
+  - IP-CIDR,220.181.174.34/32,🚀 节点选择,no-resolve
+  - DOMAIN,injections.adguard.org,DIRECT
+  - DOMAIN,local.adguard.org,DIRECT
+  - DOMAIN-SUFFIX,local,DIRECT
+  - IP-CIDR,127.0.0.0/8,DIRECT
+  - IP-CIDR,172.16.0.0/12,DIRECT
+  - IP-CIDR,192.168.0.0/16,DIRECT
+  - IP-CIDR,10.0.0.0/8,DIRECT
+  - IP-CIDR,17.0.0.0/8,DIRECT
+  - IP-CIDR,100.64.0.0/10,DIRECT
+  - IP-CIDR,224.0.0.0/4,DIRECT
+  - IP-CIDR6,fe80::/10,DIRECT
+  - DOMAIN-SUFFIX,cn,DIRECT
+  - DOMAIN-KEYWORD,-cn,DIRECT
+  - GEOIP,CN,DIRECT
+  - MATCH,🚀 节点选择

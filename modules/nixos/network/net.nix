@@ -15,7 +15,7 @@ in
         enable = true;
         checkReversePath = "loose";
         filterForward = true;
-        trustedInterfaces = [ "Meta" ];
+        trustedInterfaces = [ "Mihomo" ];
       };
       networkmanager = mkIf hasDisplay {
         enable = true;
