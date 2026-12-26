@@ -7,12 +7,18 @@
 let
   cfg = config.network'.mihomo;
   inherit (lib) mkEnableOption mkIf;
-
   rules = map (lib.removePrefix "- ") (
-    lib.filter (lib.hasPrefix "- ") (lib.splitString "\n" (builtins.readFile ./mihomo-rules.yaml))
+    lib.filter (lib.hasPrefix "- ") (
+      map lib.strings.trim (lib.splitString "\n" (builtins.readFile ./mihomo-rules.yaml))
+    )
   );
-
   configYaml = lib.generators.toYAML { } {
+    "geox-url" = {
+      mmdb = "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb";
+      geoip = "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip-lite.dat";
+      geosite = "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geosite.dat";
+      asn = "https://testingcf.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/GeoLite2-ASN.mmdb";
+    };
     "mixed-port" = 7897;
     "allow-lan" = false;
     "bind-address" = "*";
@@ -38,9 +44,11 @@ let
       "auto-route" = true;
       "auto-detect-interface" = true;
       "auto-redirect" = true;
-      "strict-route" = false;
-      "route-exclude-address" = [ ];
-      "dns-hijack" = [ "any:53" ];
+      "strict-route" = true;
+      "dns-hijack" = [
+        "any:53"
+        "tcp://any:53"
+      ];
     };
     dns = {
       enable = true;
@@ -63,15 +71,6 @@ let
         "github.com"
         "ssh.github.com"
       ];
-      "default-nameserver" = [
-        "system"
-        "223.6.6.6"
-        "8.8.8.8"
-        "2400:3200::1"
-        "2001:4860:4860::8888"
-      ];
-      "direct-nameserver" = [ ];
-      "direct-nameserver-follow-policy" = true;
       nameserver = [
         "8.8.8.8"
         "https://doh.pub/dns-query"
@@ -82,21 +81,6 @@ let
         "https://dns.alidns.com/dns-query"
         "tls://223.5.5.5"
       ];
-      fallback = [ ];
-      "fallback-filter" = {
-        domain = [
-          "+.google.com"
-          "+.facebook.com"
-          "+.youtube.com"
-        ];
-        geoip = true;
-        "geoip-code" = "CN";
-        ipcidr = [
-          "240.0.0.0/4"
-          "0.0.0.0/32"
-        ];
-      };
-      "prefer-h3" = true;
       "respect-rules" = true;
       "use-hosts" = false;
       "use-system-hosts" = false;
