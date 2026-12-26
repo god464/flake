@@ -22,7 +22,7 @@
   };
   network' = {
     net.name = "laptop";
-    clash.enable = true;
+    mihomo.enable = true;
   };
   vaultix = {
     settings = {
