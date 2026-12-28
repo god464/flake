@@ -13,7 +13,7 @@ jobs:
       - name: Install Nix
         uses: DeterminateSystems/nix-installer-action@v23
       - name: Magic Nix Cache
-        uses: Mic92/hestia@v3.1.0
+        uses: Mic92/hestia@v3.2.0
       - name: Cachix
         uses: cachix/cachix-action@v18
         with:
