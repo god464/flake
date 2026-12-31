@@ -17,6 +17,8 @@ in
       ".local/state/nvim"
       ".config/github-copilot"
       ".omp"
+      ".claude"
+      ".codex"
     ];
   };
 }
